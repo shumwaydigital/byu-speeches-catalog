@@ -36757,6 +36757,23 @@
    }
   ]
  },
+ "32562": {
+  "dur": 1487,
+  "fetched": "2026-12-03",
+  "keywords": [],
+  "modified": "2026-12-01T22:25:30",
+  "mp3": "https://speeches.byu.edu/wp-content/uploads/2026/12/BYUS-Farnes-Timothy-L.-2026_12_01-v1.0.mp3",
+  "videos": [
+   {
+    "id": "vFuKvsJuA60",
+    "kind": "full"
+   },
+   {
+    "id": "jpKJqCnywRY",
+    "kind": "short"
+   }
+  ]
+ },
  "3259": {
   "dur": 1890,
   "fetched": "2026-11-11",
