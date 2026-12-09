@@ -36774,6 +36774,23 @@
    }
   ]
  },
+ "32572": {
+  "dur": 1604,
+  "fetched": "2026-12-09",
+  "keywords": [],
+  "modified": "2026-12-08T18:22:12",
+  "mp3": "https://speeches.byu.edu/wp-content/uploads/2026/12/BYUS-Gong-Gerrit-W.-2026_12_08-v1.0.mp3",
+  "videos": [
+   {
+    "id": "delNa8IkfhA",
+    "kind": "full"
+   },
+   {
+    "id": "B4NV_qiUF_o",
+    "kind": "short"
+   }
+  ]
+ },
  "3259": {
   "dur": 1890,
   "fetched": "2026-11-11",
